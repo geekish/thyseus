@@ -1,61 +1,61 @@
 {
-	"name": "thyseus",
-	"version": "0.18.0",
-	"description": "An archetypal Entity Component System for the modern web",
-	"author": "Jaime Gensler",
-	"license": "MIT",
-	"homepage": "https://thyseus.dev",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/JaimeGensler/thyseus"
-	},
-	"keywords": [
-		"ecs",
-		"entity component system",
-		"typescript",
-		"game engine",
-		"game dev",
-		"thread",
-		"threading",
-		"multithreaded",
-		"multithreading",
-		"archetype",
-		"archetypal",
-		"table"
-	],
-	"type": "module",
-	"files": [
-		"dist"
-	],
-	"module": "./dist/index.js",
-	"main": "./src/index.umd.cjs",
-	"types": "./dist/index.d.ts",
-	"exports": {
-		"./package.json": "./package.json",
-		"./src/*": "./src/*",
-		".": {
-			"types": "./dist/index.d.ts",
-			"import": "./dist/index.js",
-			"require": "./dist/index.umd.cjs"
-		}
-	},
-	"scripts": {
-		"dev": "vitest",
-		"test": "vitest",
-		"build": "vite build && tsup src/index.ts --dts-only",
-		"test:coverage": "vitest run --coverage",
-		"typecheck": "tsc --noEmit",
-		"bump": "pnpm build && changeset version"
-	},
-	"dependencies": {
-		"esm-env": "^1.0.0"
-	},
-	"devDependencies": {
-		"@vitest/coverage-c8": "^0.31.4",
-		"@vitest/web-worker": "^0.31.4",
-		"tsup": "^6.7.0",
-		"typescript": "^5.1.3",
-		"vite": "^4.3.9",
-		"vitest": "^0.31.4"
-	}
+  "name": "thyseus",
+  "version": "0.18.0",
+  "description": "An archetypal Entity Component System for the modern web",
+  "author": "Jaime Gensler",
+  "license": "MIT",
+  "homepage": "https://thyseus.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JaimeGensler/thyseus"
+  },
+  "keywords": [
+    "ecs",
+    "entity component system",
+    "typescript",
+    "game engine",
+    "game dev",
+    "thread",
+    "threading",
+    "multithreaded",
+    "multithreading",
+    "archetype",
+    "archetypal",
+    "table"
+  ],
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "module": "./dist/index.js",
+  "main": "./src/index.umd.cjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    "./src/*": "./src/*",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.umd.cjs"
+    }
+  },
+  "scripts": {
+    "dev": "vitest",
+    "test": "vitest",
+    "build": "tsdown",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "bump": "pnpm build && changeset version"
+  },
+  "dependencies": {
+    "esm-env": "catalog:"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "catalog:",
+    "@vitest/web-worker": "catalog:",
+    "tsdown": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  }
 }

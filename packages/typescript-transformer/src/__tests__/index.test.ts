@@ -1,6 +1,6 @@
-import { describe, it, expect } from 'vitest';
-import ts from 'typescript';
 import prettier from 'prettier';
+import ts from 'typescript';
+import { describe, expect, it } from 'vitest';
 import { getTransformer } from '../index';
 
 createSuite(

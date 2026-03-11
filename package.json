@@ -1,24 +1,24 @@
 {
-	"description": "Monorepo for Thyseus, an archetypal Entity Component System for the modern web",
-	"author": "Jaime Gensler",
-	"license": "MIT",
-	"scripts": {
-		"dev": "pnpm test",
-		"test": "vitest",
-		"build": "cd packages/typescript-transformer && pnpm build && cd packages/transformer-rollup && pnpm build"
-	},
-	"keywords": [
-		"typescript",
-		"ts",
-		"compiler",
-		"transformer",
-		"transpiler",
-		"thyseus",
-		"ecs"
-	],
-	"devDependencies": {
-		"@changesets/cli": "^2.26.2",
-		"vite": "^4.3.9",
-		"vitest": "^0.29.8"
-	}
+  "description": "Monorepo for Thyseus, an archetypal Entity Component System for the modern web",
+  "author": "Jaime Gensler",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm test",
+    "test": "vitest",
+    "build": "pnpm -r build"
+  },
+  "keywords": [
+    "typescript",
+    "ts",
+    "compiler",
+    "transformer",
+    "transpiler",
+    "thyseus",
+    "ecs"
+  ],
+  "devDependencies": {
+    "@changesets/cli": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  }
 }

@@ -1,7 +1,7 @@
-/// <reference types="vitest" />
-import { defineConfig } from 'vitest/config';
-import { resolve } from 'path';
+/// <reference types="vitest/config" />
+import { resolve } from 'node:path';
 import tsconfigPaths from 'vite-tsconfig-paths';
+import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
 	plugins: [tsconfigPaths()],

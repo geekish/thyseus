@@ -1,0 +1,55 @@
+{
+  "name": "@thyseus/unplugin-thyseus",
+  "version": "0.18.0",
+  "description": "Unplugin plugin for the Thyseus transformer",
+  "author": "Jaime Gensler",
+  "license": "MIT",
+  "homepage": "https://thyseus.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JaimeGensler/thyseus"
+  },
+  "keywords": [
+    "thyseus",
+    "typescript",
+    "transformer",
+    "transpiler",
+    "compiler",
+    "esbuild",
+    "rolldown",
+    "rollup"
+  ],
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "module": "./dist/index.js",
+  "main": "./dist/index.umd.cjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    "./src/*": "./src/*",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.umd.cjs"
+    }
+  },
+  "scripts": {
+    "dev": "pnpm test",
+    "test": "vitest",
+    "build": "tsdown"
+  },
+  "peerDependencies": {
+    "thyseus": "^0.17.0"
+  },
+  "dependencies": {
+    "unplugin": "^3.0.0",
+    "@thyseus/typescript-transformer": "workspace:*",
+    "typescript": "catalog:"
+  },
+  "devDependencies": {
+    "tsdown": "catalog:",
+    "vitest": "catalog:"
+  }
+}
